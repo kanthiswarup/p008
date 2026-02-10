@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main container */
+.app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login/Register card */
+.login-container {
+  width: 380px;
+  background: white;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Heading */
+.login-container h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Input group */
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+  background-color: #fafafa;
+}
+
+/* Input field */
+.input-group input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 8px;
+  font-size: 14px;
+  background: transparent;
+}
+
+/* Icons */
+.left-icon,
+.right-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+/* First button (SIGN IN / REGISTER) */
+button:first-of-type {
+  background-color: #2563eb;
+  color: white;
+}
+
+button:first-of-type:hover {
+  background-color: #1e4fd1;
+}
+
+/* Second button (Google button) */
+button:nth-of-type(2) {
+  background-color: #f3f4f6;
+  color: #111;
+  border: 1px solid #ccc;
+}
+
+button:nth-of-type(2):hover {
+  background-color: #e5e7eb;
+}
+
+/* Paragraph text */
+.login-container p {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #444;
+}
+
+/* Label link */
+.login-container label {
+  color: #2563eb;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-container label:hover {
+  text-decoration: underline;
+}
